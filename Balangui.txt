@@ -1,6 +1,1579 @@
+commit 2ef23e7cdeeeef42d0b7c33293e5e7c37ec65888
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-11-07 01:10:54 +0000
+Commit:     Lostark47 <lilransom47@gmail.com>
+CommitDate: 2026-11-07 01:10:54 +0000
+
+    1
+
+diff --git a/Balangui.txt b/Balangui.txt
+new file mode 100644
+index 0000000..e38c183
+--- /dev/null
++++ b/Balangui.txt
+@@ -0,0 +1,1556 @@
++commit ce17df3a73be29be3b0b3611bd82aa5287aa2938
++Author: Lostark47 <lilransom47@gmail.com>
++Date:   Tue Oct 13 01:32:20 2026 +0000
++
++    Completed Emmet Laboratory Activity
++
++diff --git a/emmet-laboratory/portfolio.html b/emmet-laboratory/portfolio.html
++index c9a723b..00410cc 100644
++--- a/emmet-laboratory/portfolio.html
+++++ b/emmet-laboratory/portfolio.html
++@@ -20,5 +20,94 @@
++             <li><a href="">Contact</a></li>
++         </ul>
++     </nav>
+++
+++    <main>
+++        <section><h1>About</h1>
+++            <p>short</p>
+++            <img src="" alt="">
+++        </section>
+++
+++        <div>
+++            <section><h1>Skills</h1>
+++                <ul>
+++                    <lo>
+++                        <li>HTML</li>
+++                        <li>CSS</li>
+++                        <li>Java</li>
+++                        <li>Javascript</li>
+++                        <li>PHP</li>
+++                        <li>MySQl</li>
+++                    </lo>
+++                </ul>
+++
+++                <Project>
+++                    <container>
+++                        <h1>HTML computting</h1>
+++                        <p>basic of html</p>
+++                        <a href=""></a>
+++                    </container>
+++                </Project>
+++                <Project>
+++                    <container>
+++                        <h1>HTML computting</h1>
+++                        <p>basic of html</p>
+++                        <a href=""></a>
+++                    </container>
+++                </Project>
+++                <Project>
+++                    <container>
+++                        <h1>HTML computting</h1>
+++                        <p>basic of html</p>
+++                        <a href=""></a>
+++                    </container>
+++                </Project>
+++                <Project>
+++                    <container>
+++                        <h1>HTML computting</h1>
+++                        <p>basic of html</p>
+++                        <a href=""></a>
+++                    </container>
+++                </Project>
+++                <Project>
+++                    <container>
+++                        <h1>HTML computting</h1>
+++                        <p>basic of html</p>
+++                        <a href=""></a>
+++                    </container>
+++                </Project>
+++
+++            </section>
+++        </div>
+++
+++        <div>
+++            <section>
+++                <input type="text" placeholder="name">
+++                <input type="email" name="" id="" placeholder="email">
+++                <input type="checkbox" name="" id="" value="CIT1">
+++                <input type="checkbox" name="" id="" value="CIT2">
+++                <input type="checkbox" name="" id="" value="CC4">
+++                <input type="checkbox" name="" id="" value="CC5">
+++                <input type="text" placeholder="Comments">
+++                <input type="submit" value="Submit">
+++            </section>
+++        </div>
+++
+++
+++        <nav>
+++            <ul>
+++                <li><a href="">Home</a></li>
+++                <li><a href="">About</a></li>
+++                <li><a href="">Contact</a></li>
+++                <li><a href="">Skills</a></li>
+++                <li><a href="">Service</a></li>
+++            </ul>
+++        </nav>
+++
+++        <footer>
+++            <p>© 2026 - Your Name</p>
+++        </footer>
+++
+++
+++    </main>
++ </body>
++ </html>
++\ No newline at end of file
++
++commit ffb42df8eca38cae6fed0202063ffc12fbb9123a
++Author: Lostark47 <lilransom47@gmail.com>
++Date:   Sat Oct 10 01:44:14 2026 +0000
++
++    Completed Emmet Laboratory Activity
++
++diff --git a/emmet-laboratory/04-form.html b/emmet-laboratory/04-form.html
++index 41a803f..83f5034 100644
++--- a/emmet-laboratory/04-form.html
+++++ b/emmet-laboratory/04-form.html
++@@ -6,18 +6,18 @@
++     <title>Document</title>
++ </head>
++ <body>
++-    <form action="">
++-        <input type="text" placeholder="25-6212-456" maxlength="11" required>
++-        <input type="text" placeholder="Enter your Full name" minlength="5" required>
++-        <input type="email" placeholder="email" required>
++-        <input type="password" placeholder="password" minlength="8" maxlength="30">
++-        <input type="text" placeholder="Gender">
++-        <input type="text" placeholder="Course" required>
++-        <input type="text" placeholder="Hobbies">
++-        <input type="text" placeholder="address" required>
++-        <input type="radio">
++-        <textarea name="comments" id=""></textarea>
++-        <input type="submit">
++-    </form>
+++     <form action="">
+++        <input type="text" placeholder="85-3455-345" id="ID" maxlength="11" required>
+++        <input type="text" id="name" placeholder="Full name" maxlength="30" required>
+++        <input type="email" placeholder="name@gmail.com" required>
+++        <input type="password" placeholder="password" minlength="8" required>
+++        <p><input type="checkbox" name="Male" id="M">Male</p>
+++        <p><input type="checkbox" name="Female" id="F">Female</p>
+++        <input type="text" name="Courses" placeholder="Ex... BSIT" required>
+++        <input type="text" name="Hobbies" placeholder="Ex... Reading">
+++        <input type="text" name="Address" id="Home" placeholder="Ex...Gov Rd pack" required>
+++        <input type="button" value="Submit">
+++
+++     </form>
++ </body>
++ </html>
++\ No newline at end of file
++
++commit 6e2c8375136cb77428a4987b0490dd4deecb2fb4
++Author: Lostark47 <lilransom47@gmail.com>
++Date:   Thu Oct 8 01:50:42 2026 +0000
++
++    initial commit
++
++diff --git a/emmet-laboratory/05-semantic.html b/emmet-laboratory/05-semantic.html
++index eb96e81..2a4fa22 100644
++--- a/emmet-laboratory/05-semantic.html
+++++ b/emmet-laboratory/05-semantic.html
++@@ -33,7 +33,7 @@
++             <ul>
++                 <li><a href="">Menu 1</a></li>
++                 <li><a href="">Menu 2</a></li>
++-                <li><a href="">Menu 3</a></li>
+++                <li><a href="">Menu 3</a></li>  
++                 <li><a href="">Menu 4</a></li>
++             </ul>
++         </nav>
++diff --git a/emmet-laboratory/portfolio.html b/emmet-laboratory/portfolio.html
++index d01f779..c9a723b 100644
++--- a/emmet-laboratory/portfolio.html
+++++ b/emmet-laboratory/portfolio.html
++@@ -6,6 +6,19 @@
++     <title>Document</title>
++ </head>
++ <body>
++-    
+++    <header>
+++    <h1>Luther Balangui</h1>
+++    <h2>student of the university of the cordilleras</h2>
+++    </header>
+++
+++    <nav>
+++        <ul>
+++            <li><a href="">Home</a></li>
+++            <li><a href="">About</a></li>
+++            <li><a href="">Skills</a></li>
+++            <li><a href="">Project</a></li>
+++            <li><a href="">Contact</a></li>
+++        </ul>
+++    </nav>
++ </body>
++ </html>
++\ No newline at end of file
++
++commit 8d98b1b944f0eb9ca97a1753129377ac7858f166
++Author: Lostark47 <lilransom47@gmail.com>
++Date:   Thu Oct 8 01:43:06 2026 +0000
++
++    initial commit
++
++diff --git a/about.html b/about.html
++index e69de29..d01f779 100644
++--- a/about.html
+++++ b/about.html
++@@ -0,0 +1,11 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++    
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/contact.html b/contact.html
++index e69de29..d01f779 100644
++--- a/contact.html
+++++ b/contact.html
++@@ -0,0 +1,11 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++    
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/emmet-laboratory/01-basic.html b/emmet-laboratory/01-basic.html
++new file mode 100644
++index 0000000..f901376
++--- /dev/null
+++++ b/emmet-laboratory/01-basic.html
++@@ -0,0 +1,27 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++    <nav></nav>
+++    <h1>
+++        <h2>
+++            
+++        </h2>
+++    </h1>
+++
+++    <main>
+++        <div>
+++            <p></p>
+++        </div>
+++    </main>
+++
+++    <footer>
+++        <p></p>
+++    </footer>
+++
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/emmet-laboratory/02-classes-ids.html b/emmet-laboratory/02-classes-ids.html
++new file mode 100644
++index 0000000..c3d4e36
++--- /dev/null
+++++ b/emmet-laboratory/02-classes-ids.html
++@@ -0,0 +1,62 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++    <header>WELCOME</header>
+++    <nav id="main">
+++        
+++    </nav>
+++    <main class="content">
+++    </main>
+++    <section id="about"></section>
+++
+++    <p class="introduction"></p>
+++
+++    <div id="container">
+++<h1></h1>
+++<h2></h2>
+++<p></p>
+++<p></p>
+++
+++
+++<nav>
+++    <ul>
+++        <li></li>
+++        <li></li>
+++        <li></li>
+++        <li></li>
+++        <li></li>
+++    </ul>
+++</nav>
+++    </div>
+++
+++    <div class="card featured">
+++
+++        <div></div>
+++        <div></div>
+++        <div></div>
+++        <p></p>
+++        <p></p>
+++        <p></p>
+++        <p></p>
+++        <p></p>
+++
+++<h1>my web development journey</h1>
+++<p>i Am Learning html,css,javascript and webdevelopment</p>
+++
+++
+++
+++
+++
+++    </div>
+++    <section id="about" class="content-section"></section>
+++
+++
+++
+++    <footer class="Site-footer"></footer>
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/emmet-laboratory/03-navigation.html b/emmet-laboratory/03-navigation.html
++new file mode 100644
++index 0000000..48895b4
++--- /dev/null
+++++ b/emmet-laboratory/03-navigation.html
++@@ -0,0 +1,76 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++<nav>
+++    <ul>
+++        <li><a href="index.html">Home</a></li>
+++        <li><a href="">About</a></li>
+++        <li><a href="">Portfolio</a></li>
+++        <li><a href="">Services</a></li>
+++        <li><a href="">Contact</a></li>
+++    </ul>
+++</nav>
+++<nav>
+++    <ul>
+++        <li><a href="">menu 1</a></li>
+++        <li><a href="">menu 2</a></li>
+++        <li><a href="">menu 3</a></li>
+++        <li><a href="">menu 4</a></li>
+++        <li><a href="">menu 5</a></li>
+++    </ul>
+++</nav>
+++
+++
+++
+++
+++
+++<nav>
+++    <container>
+++        <ul>
+++            <li id="menu">Home</li>
+++            <li id="menu">About</li>
+++            <li id="menu">Services</li>
+++            <li id="menu">Projects</li>
+++            <li id="menu">Contact</li>
+++        </ul>
+++    </container>
+++</nav>
+++
+++
+++
+++
+++    <ul>
+++        <li class="items1"></li>
+++        <li class="items2"></li>
+++        <li class="items3"></li>
+++        <li class="items4"></li>
+++        <li class="items5"></li>
+++    </ul>
+++
+++    <ul>
+++        <li>menu 1</li>
+++        <li>menu 2</li>
+++        <li>menu 3</li>
+++        <li>menu 4</li>
+++        <li>menu 5</li>
+++    </ul>
+++
+++
+++
+++    <div>
+++        <container>
+++
+++            <input type="text" placeholder="Enter your Name">
+++            <input type="email" placeholder="Enter your email">
+++            <img src="" alt="">
+++            <a href="https://www.google.com/?safe=active&ssui=on">Google</a>
+++
+++        </container>
+++    </div>
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/emmet-laboratory/04-form.html b/emmet-laboratory/04-form.html
++new file mode 100644
++index 0000000..41a803f
++--- /dev/null
+++++ b/emmet-laboratory/04-form.html
++@@ -0,0 +1,23 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++    <form action="">
+++        <input type="text" placeholder="25-6212-456" maxlength="11" required>
+++        <input type="text" placeholder="Enter your Full name" minlength="5" required>
+++        <input type="email" placeholder="email" required>
+++        <input type="password" placeholder="password" minlength="8" maxlength="30">
+++        <input type="text" placeholder="Gender">
+++        <input type="text" placeholder="Course" required>
+++        <input type="text" placeholder="Hobbies">
+++        <input type="text" placeholder="address" required>
+++        <input type="radio">
+++        <textarea name="comments" id=""></textarea>
+++        <input type="submit">
+++    </form>
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/emmet-laboratory/05-semantic.html b/emmet-laboratory/05-semantic.html
++new file mode 100644
++index 0000000..eb96e81
++--- /dev/null
+++++ b/emmet-laboratory/05-semantic.html
++@@ -0,0 +1,50 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++    <header>
+++        <h1></h1>
+++    </header>
+++    <nav>
+++        <ul>
+++            <li><a href="">Home</a></li>
+++            <li><a href="">About</a></li>
+++            <li><a href="">Skills</a></li>
+++            <li><a href="">Contact</a></li>
+++        </ul>
+++    </nav>
+++    <main>
+++        <section>
+++            <article>
+++                <aside></aside>
+++            </article>
+++        </section>
+++    </main>
+++
+++<div class="container">
+++    <header>
+++        <h1>portfolio</h1>
+++        <p>web Developer</p>
+++        <nav>
+++            <ul>
+++                <li><a href="">Menu 1</a></li>
+++                <li><a href="">Menu 2</a></li>
+++                <li><a href="">Menu 3</a></li>
+++                <li><a href="">Menu 4</a></li>
+++            </ul>
+++        </nav>
+++    </header>
+++</div>
+++
+++
+++
+++
+++    <footer>
+++        <p></p>
+++    </footer>
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/emmet-laboratory/index.html b/emmet-laboratory/index.html
++new file mode 100644
++index 0000000..d01f779
++--- /dev/null
+++++ b/emmet-laboratory/index.html
++@@ -0,0 +1,11 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++    
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/emmet-laboratory/portfolio.html b/emmet-laboratory/portfolio.html
++new file mode 100644
++index 0000000..d01f779
++--- /dev/null
+++++ b/emmet-laboratory/portfolio.html
++@@ -0,0 +1,11 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++    
+++</body>
+++</html>
++\ No newline at end of file
++
++commit 80c5d95751203d036cb183bf1e549a83b1fa5e3e
++Author: Lostark47 <lilransom47@gmail.com>
++Date:   Sat Oct 3 01:45:59 2026 +0000
++
++    update
++
++diff --git a/education.html b/education.html
++new file mode 100644
++index 0000000..dfffe06
++--- /dev/null
+++++ b/education.html
++@@ -0,0 +1,11 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++   
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/images.html b/images.html
++index 7138b81..c16af7d 100644
++--- a/images.html
+++++ b/images.html
++@@ -8,6 +8,6 @@
++ <body>
++     <p><img src="C:\Users\M307user\Downloads\images.jpg" alt="nature"
++         width="500"
++-    height="500" id="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works"></p>
+++    height="500" id="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works">nature</p>
++ </body>
++ </html>
++\ No newline at end of file
++diff --git a/jojo b/jojo
++deleted file mode 100644
++index 8b13789..0000000
++--- a/jojo
+++++ /dev/null
++@@ -1 +0,0 @@
++-
++diff --git a/lists.html b/lists.html
++index 7bfdb6d..fa48660 100644
++--- a/lists.html
+++++ b/lists.html
++@@ -6,40 +6,39 @@
++     <title>Document</title>
++ </head>
++ <body>
++-    <p>
++-<ul>
++-    <li>pizza</li>
++-    <li>fries</li>
++-    <li>burger</li>
++-</ul>
++-<br>
++-<ol>
++-    <li>JavaScript</li>
++-    <li>Python</li>
++-    <li>Java</li>
++-    <li>PHP</li>
++-    <li>C#</li> 
++-</ol>
++-     <br>   
+++<p>
+++    <ul>
+++        <li>pizza</li>
+++        <li>burger </li>
+++        <li>fries</li>
+++    </ul>
+++</p>
+++
++ 
++-<li>   computer Science
++-    
++-    <li>programming</li>
++-    <lo>
++-    <li>Java</li>
+++
+++ <ol>
+++    <li>javascript</li>
++     <li>Python</li>
++-    <li>PHP</li>
++-    </lo>
++-    <br>
++-    <br>
++-    <li>Web Development</li>
++-    <lo>
++-    <li>HTML</li>
++-    <li>CSS</li>
++-    <li>JavaScript</li>
++-</lo>
++-</li>
+++    <li>Java </li>
+++    <li>PHP </li>
+++    <li>C# </li>
+++ </ol>
+++
+++ <ul>Computer science
+++    <ol>programming
+++        <li>java</li>
+++        <li>Python</li>
+++        <li>PHP</li>
+++    </ol>
+++ </ul>
++ 
+++ <ul>
+++    <ol>Web Development
+++        <li>Html</li>
+++        <li>CSS</li>
+++        <li>javascript</li>
+++    </ol>
+++ </ul>
++     </p>
++ 
++ 
++diff --git a/personalWEB.html b/personalWEB.html
++new file mode 100644
++index 0000000..70c38be
++--- /dev/null
+++++ b/personalWEB.html
++@@ -0,0 +1,17 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>personal</title>
+++</head>
+++<body>
+++    <nav>
+++        <a href="index.html">Home</a>
+++        <a href="about.html">about</a>
+++        <a href="education.html">education</a>
+++        <a href="lists.html">Skills</a>
+++        <a href="contact.html">Contact</a>
+++    </nav>
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/registration.html b/registration.html
++index f6b0d10..14e6174 100644
++--- a/registration.html
+++++ b/registration.html
++@@ -7,17 +7,18 @@
++ </head>
++ <body>
++     <form action="">
+++        <center>
++ <h1>Registration form</h1>
++ <h3>Name</h3>
++         <input type="text"  placeholder="name" maxlength="30" required>
++ <h3>Student ID</h3>
++-<input type="text" placeholder="62-3541-361" required>
+++<input type="text" placeholder="62-3541-361" max="11" required>
++ <h3>Email</h3>
++-<input type="text" placeholder="uwju@gmail.com"   required>
++-<center>
+++<input type="text" placeholder="uwju@gmail.com" maxlength="30"  required>
+++
++ <h3>Password</h3>
++ <input type="text" placeholder="Password" minlength="8" required>
++-</center>
+++
++ <h3>Birthday</h3>
++ 
++ <p>Year</p>
++@@ -102,11 +103,11 @@
++ <input type="text" placeholder="ex..#875 leana hill" required>
++ <h3>Comments</h3>
++ <input type="text" minlength="10">
++-
+++<br>
++ <button>Submit</button>
++ <button>reset</button>
++ 
++-
+++</center>
++     </form>
++ </body>
++ </html>
++\ No newline at end of file
++diff --git a/semantic.html b/semantic.html
++index c5c0c26..9da1e61 100644
++--- a/semantic.html
+++++ b/semantic.html
++@@ -6,28 +6,28 @@
++     <title>Document</title>
++ </head>
++ <body>
++-    <header><h1>The importance of web Development skills</h1></header>
++-    <nav><p>
++-        
++-        <a href="index.html"> Home </a>
++-         |
++-        <a href="about.html"> About </a>
++-         |
++-        <a href="contact.html"> Contact </a>
++-        
++-    </p></nav>
++-    <main>
++-        <h2>skill u need to learn</h2>
++-        <p>master javascript,java,python,C++</p>
++-        <section> <article>
++-            Web developer
++-        </article></section>
++-        <aside>awdawdaw</aside>
++-        <p>llllll</p>
+++  <header>
+++    <h1></h1>
+++  </header>
++ 
++-    </main>
++-    <footer>
++-        the end
++-    </footer>
+++  <nav>
+++    <ul>
+++        <li><a href=""></a></li>
+++        <li><a href=""></a></li>
+++        <li><a href=""></a></li>
+++        <li><a href=""></a></li>
+++    </ul>
+++  </nav>
+++
+++  <main>
+++    <section>
+++        <article></article>
+++    </section>
+++  </main>
+++
+++
+++  <footer>
+++    <p></p>
+++  </footer>
++ </body>
++ </html>
++\ No newline at end of file
++
++commit c88506169e5d6c9114b611e5905e94ac937037c8
++Author: Lostark47 <lilransom47@gmail.com>
++Date:   Sat Sep 19 09:59:30 2026 +0800
++
++    Add files via upload
++
++diff --git a/images.html b/images.html
++index f71f025..7138b81 100644
++--- a/images.html
+++++ b/images.html
++@@ -6,8 +6,8 @@
++     <title>Document</title>
++ </head>
++ <body>
++-    <p><img src="https://www.facebook.com/p/Random-Nature-Stuff-100068725774588/" alt="nature"
++-        width="200"
++-    height="200"></p>
+++    <p><img src="C:\Users\M307user\Downloads\images.jpg" alt="nature"
+++        width="500"
+++    height="500" id="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works"></p>
++ </body>
++ </html>
++\ No newline at end of file
++diff --git a/multimedia.html b/multimedia.html
++new file mode 100644
++index 0000000..bd049f5
++--- /dev/null
+++++ b/multimedia.html
++@@ -0,0 +1,20 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++    <h2>images</h2>
+++    <img src="C:\Users\M307user\Downloads\images.jpg" alt="">
+++
+++    <h2>audio</h2>
+++    
+++    <audio src=""></audio>
+++    
+++    <h2>vid</h2>
+++    <video src=""></video>
+++
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/registration.html b/registration.html
++index 71ff01b..f6b0d10 100644
++--- a/registration.html
+++++ b/registration.html
++@@ -14,8 +14,10 @@
++ <input type="text" placeholder="62-3541-361" required>
++ <h3>Email</h3>
++ <input type="text" placeholder="uwju@gmail.com"   required>
+++<center>
++ <h3>Password</h3>
++ <input type="text" placeholder="Password" minlength="8" required>
+++</center>
++ <h3>Birthday</h3>
++ 
++ <p>Year</p>
++@@ -32,7 +34,7 @@
++     <option value="">2009</option>
++     <option value="">2010</option>
++ </select>
++-<p>month</p>
+++<p>Month</p>
++ <select name="month" id="">
++     <option value="">1</option>
++     <option value="">2</option>
++@@ -84,22 +86,22 @@
++ </select>
++ 
++ <h3>Gender</h3>
++-<select name="gender" id="">
+++<select name="gender" id="" required>
++     <option value="">male</option>
++     <option value="">female</option>
++ </select>
++ <h3>Program</h3>
++-<select name="courses" id="">
+++<select name="courses" id="" required>
++     <option value="">CITCS</option>
++     <option value="">CRIM</option>
++     <option value="">Accountancy</option>
++ </select>
++ <h3>Hobbies</h3>
++-<input type="text" placeholder="ex..basketball" maxlength="50">
+++<input type="text" placeholder="ex..basketball" maxlength="30">
++ <h3>Address</h3>
++ <input type="text" placeholder="ex..#875 leana hill" required>
++ <h3>Comments</h3>
++-<input type="text" minlength="30">
+++<input type="text" minlength="10">
++ 
++ <button>Submit</button>
++ <button>reset</button>
++diff --git a/schedule.html b/schedule.html
++index a98de33..b5d3f54 100644
++--- a/schedule.html
+++++ b/schedule.html
++@@ -7,7 +7,7 @@
++ </head>
++ <body>
++     <table border="1">
++-        <colspan ="5">
+++        <colspan aria-colspan="5">
++   <tr>
++     
++     <th>day</th>
++@@ -37,10 +37,10 @@
++ 
++   
++   <tr>
++-    <td>tuesday</td>
++-    <td>10:10am</td>
++-    <td>pathfit</td>
++-    <td>gym</td>
+++    <td>sunday</td>
+++    <td>10:24am</td>
+++    <td>math</td>
+++    <td>u807</td>
++     <td>instructor</td>
++   </tr>
++   </colspan>
++diff --git a/semantic.html b/semantic.html
++index a03254d..c5c0c26 100644
++--- a/semantic.html
+++++ b/semantic.html
++@@ -23,6 +23,7 @@
++             Web developer
++         </article></section>
++         <aside>awdawdaw</aside>
+++        <p>llllll</p>
++ 
++     </main>
++     <footer>
++
++commit 2dd47730151bbb11ef04013d226a15336efb60b1
++Author: Lostark47 <lilransom47@gmail.com>
++Date:   Sat Sep 19 09:39:05 2026 +0800
++
++    Add files via upload
++
++diff --git a/registration.html b/registration.html
++index e05f71d..71ff01b 100644
++--- a/registration.html
+++++ b/registration.html
++@@ -9,7 +9,7 @@
++     <form action="">
++ <h1>Registration form</h1>
++ <h3>Name</h3>
++-        <input type="text"  placeholder="name" maxlength="30">
+++        <input type="text"  placeholder="name" maxlength="30" required>
++ <h3>Student ID</h3>
++ <input type="text" placeholder="62-3541-361" required>
++ <h3>Email</h3>
++@@ -89,10 +89,17 @@
++     <option value="">female</option>
++ </select>
++ <h3>Program</h3>
++-<select name="" id=""></select>
+++<select name="courses" id="">
+++    <option value="">CITCS</option>
+++    <option value="">CRIM</option>
+++    <option value="">Accountancy</option>
+++</select>
++ <h3>Hobbies</h3>
+++<input type="text" placeholder="ex..basketball" maxlength="50">
++ <h3>Address</h3>
+++<input type="text" placeholder="ex..#875 leana hill" required>
++ <h3>Comments</h3>
+++<input type="text" minlength="30">
++ 
++ <button>Submit</button>
++ <button>reset</button>
++diff --git a/semantic.html b/semantic.html
++new file mode 100644
++index 0000000..a03254d
++--- /dev/null
+++++ b/semantic.html
++@@ -0,0 +1,32 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++    <header><h1>The importance of web Development skills</h1></header>
+++    <nav><p>
+++        
+++        <a href="index.html"> Home </a>
+++         |
+++        <a href="about.html"> About </a>
+++         |
+++        <a href="contact.html"> Contact </a>
+++        
+++    </p></nav>
+++    <main>
+++        <h2>skill u need to learn</h2>
+++        <p>master javascript,java,python,C++</p>
+++        <section> <article>
+++            Web developer
+++        </article></section>
+++        <aside>awdawdaw</aside>
+++
+++    </main>
+++    <footer>
+++        the end
+++    </footer>
+++</body>
+++</html>
++\ No newline at end of file
++
++commit 7489e4416fe89a0c697291f52863b488e8e71bda
++Author: Lostark47 <lilransom47@gmail.com>
++Date:   Thu Sep 17 09:59:23 2026 +0800
++
++    Add files via upload
++
++diff --git a/registration.html b/registration.html
++index e1c6ac3..e05f71d 100644
++--- a/registration.html
+++++ b/registration.html
++@@ -89,6 +89,7 @@
++     <option value="">female</option>
++ </select>
++ <h3>Program</h3>
+++<select name="" id=""></select>
++ <h3>Hobbies</h3>
++ <h3>Address</h3>
++ <h3>Comments</h3>
++
++commit 174bf517b1ef8716b2e8ff4d4c3f108468d2f071
++Author: Lostark47 <lilransom47@gmail.com>
++Date:   Thu Sep 17 09:56:30 2026 +0800
++
++    Add files via upload
++
++diff --git a/links.html b/links.html
++index f0a7e02..d542359 100644
++--- a/links.html
+++++ b/links.html
++@@ -7,9 +7,13 @@
++ </head>
++ <body>
++     <p>
++-        <a href="index.html">Home</a>
++-        <a href="about.html">About</a>
++-        <a href="contact.html">Contact</a>
+++        
+++        <a href="index.html"> Home </a>
+++         |
+++        <a href="about.html"> About </a>
+++         |
+++        <a href="contact.html"> Contact </a>
+++        
++     </p>
++ </body>
++ </html>
++\ No newline at end of file
++diff --git a/lists.html b/lists.html
++index 855a8e9..7bfdb6d 100644
++--- a/lists.html
+++++ b/lists.html
++@@ -21,23 +21,25 @@
++     <li>C#</li> 
++ </ol>
++      <br>   
++-<ol>
+++
++ <li>   computer Science
++     
++     <li>programming</li>
+++    <lo>
++     <li>Java</li>
++     <li>Python</li>
++     <li>PHP</li>
++-
+++    </lo>
++     <br>
++     <br>
++-    Web Development
+++    <li>Web Development</li>
+++    <lo>
++     <li>HTML</li>
++     <li>CSS</li>
++     <li>JavaScript</li>
++-
+++</lo>
++ </li>
++-</ol>
+++
++     </p>
++ 
++ 
++diff --git a/registration.html b/registration.html
++new file mode 100644
++index 0000000..e1c6ac3
++--- /dev/null
+++++ b/registration.html
++@@ -0,0 +1,102 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++    <form action="">
+++<h1>Registration form</h1>
+++<h3>Name</h3>
+++        <input type="text"  placeholder="name" maxlength="30">
+++<h3>Student ID</h3>
+++<input type="text" placeholder="62-3541-361" required>
+++<h3>Email</h3>
+++<input type="text" placeholder="uwju@gmail.com"   required>
+++<h3>Password</h3>
+++<input type="text" placeholder="Password" minlength="8" required>
+++<h3>Birthday</h3>
+++
+++<p>Year</p>
+++<select name="year" id="">
+++    <option value="">2000</option>
+++    <option value="">2001</option>
+++    <option value="">2002</option>
+++    <option value="">2003</option>
+++    <option value="">2004</option>
+++    <option value="">2005</option>
+++    <option value="">2006</option>
+++    <option value="">2007</option>
+++    <option value="">2008</option>
+++    <option value="">2009</option>
+++    <option value="">2010</option>
+++</select>
+++<p>month</p>
+++<select name="month" id="">
+++    <option value="">1</option>
+++    <option value="">2</option>
+++    <option value="">3</option>
+++    <option value="">4</option>
+++    <option value="">5</option>
+++    <option value="">6</option>
+++    <option value="">7</option>
+++    <option value="">8</option>
+++    <option value="">9</option>
+++    <option value="">10</option>
+++    <option value="">11</option>
+++    <option value="">12</option>
+++</select>
+++<p>day</p>
+++<select name="day" id="">
+++    <option value="">1</option>
+++    <option value="">2</option>
+++    <option value="">3</option>
+++    <option value="">4</option>
+++    <option value="">5</option>
+++    <option value="">6</option>
+++    <option value="">7</option>
+++    <option value="">8</option>
+++    <option value="">9</option>
+++    <option value="">10</option>
+++    <option value="">11</option>
+++    <option value="">12</option>
+++    <option value="">13</option>
+++    <option value="">14</option>
+++    <option value="">15</option>
+++    <option value="">16</option>
+++    <option value="">17</option>
+++    <option value="">18</option>
+++    <option value="">19</option>
+++    <option value="">20</option>
+++    <option value="">21</option>
+++    <option value="">22</option>
+++    <option value="">23</option>
+++    <option value="">24</option>
+++    <option value="">25</option>
+++    <option value="">26</option>
+++    <option value="">27</option>
+++    <option value="">28</option>
+++    <option value="">29</option>
+++    <option value="">30</option>
+++    <option value="">31</option>
+++
+++</select>
+++
+++<h3>Gender</h3>
+++<select name="gender" id="">
+++    <option value="">male</option>
+++    <option value="">female</option>
+++</select>
+++<h3>Program</h3>
+++<h3>Hobbies</h3>
+++<h3>Address</h3>
+++<h3>Comments</h3>
+++
+++<button>Submit</button>
+++<button>reset</button>
+++
+++
+++    </form>
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/schedule.html b/schedule.html
++new file mode 100644
++index 0000000..a98de33
++--- /dev/null
+++++ b/schedule.html
++@@ -0,0 +1,49 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++    <table border="1">
+++        <colspan ="5">
+++  <tr>
+++    
+++    <th>day</th>
+++    <th>time</th>
+++    <th>subject</th>
+++    <th>room</th>
+++    <th>instructor</th>
+++    
+++  </tr>
+++
+++  <tr>
+++    <td>monday</td>
+++    <td>8:00am</td>
+++    <td>Web developer</td>
+++    <td>LAB 1</td>
+++    <td>instructor</td>
+++  </tr>
+++
+++  <tr>
+++    
+++    <td>tuesday</td>
+++    <td>10:10am</td>
+++    <td>pathfit</td>
+++    <td>gym</td>
+++    <td>instructor</td>
+++  </tr>
+++
+++  
+++  <tr>
+++    <td>tuesday</td>
+++    <td>10:10am</td>
+++    <td>pathfit</td>
+++    <td>gym</td>
+++    <td>instructor</td>
+++  </tr>
+++  </colspan>
+++    </table>
+++</body>
+++</html>
++\ No newline at end of file
++
++commit 38e31259c40c57baef21c0c0e19b05ae0431a092
++Author: Lostark47 <lilransom47@gmail.com>
++Date:   Tue Sep 15 10:00:27 2026 +0800
++
++    Add files via upload
++
++diff --git a/images.html b/images.html
++index e69de29..f71f025 100644
++--- a/images.html
+++++ b/images.html
++@@ -0,0 +1,13 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++    <p><img src="https://www.facebook.com/p/Random-Nature-Stuff-100068725774588/" alt="nature"
+++        width="200"
+++    height="200"></p>
+++</body>
+++</html>
++\ No newline at end of file
++
++commit 043bc8843e9c2bbfe6ba6020492375845ff7952d
++Author: Lostark47 <lilransom47@gmail.com>
++Date:   Tue Sep 15 09:57:45 2026 +0800
++
++    Add files via upload
++
++diff --git a/formatting.html b/formatting.html
++new file mode 100644
++index 0000000..7c1c094
++--- /dev/null
+++++ b/formatting.html
++@@ -0,0 +1,17 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++    
+++<p>
+++    <strong>H2O</strong> stands for
+++    <em>E = mc2</em>.
+++</p>
+++
+++
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/images.html b/images.html
++new file mode 100644
++index 0000000..e69de29
++diff --git a/index.html b/index.html
++index e69de29..9b39797 100644
++--- a/index.html
+++++ b/index.html
++@@ -0,0 +1,28 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>PEER PAGE</title>
+++</head>
+++<body>
+++   <p>------------------------------------------------</p>
+++    <h1>PEER PAGe</h1>
+++   <p>------------------------------------------------</p>
+++<br>
+++   <h2>Luther</h2>
+++<br>
+++   <p>Bachelor of Science in Information Technology</p>
+++<br>
+++   <h2>about me</h2>
+++<br>
+++   <p>student in the university of the cordilleras</p>
+++<br>
+++   <h2>main task</h2>
+++<br>
+++   <p>learn as much as i can from this school</p>
+++   
+++
+++    
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/links.html b/links.html
++new file mode 100644
++index 0000000..f0a7e02
++--- /dev/null
+++++ b/links.html
++@@ -0,0 +1,15 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++    <p>
+++        <a href="index.html">Home</a>
+++        <a href="about.html">About</a>
+++        <a href="contact.html">Contact</a>
+++    </p>
+++</body>
+++</html>
++\ No newline at end of file
++diff --git a/lists.html b/lists.html
++new file mode 100644
++index 0000000..855a8e9
++--- /dev/null
+++++ b/lists.html
++@@ -0,0 +1,45 @@
+++<!DOCTYPE html>
+++<html lang="en">
+++<head>
+++    <meta charset="UTF-8">
+++    <meta name="viewport" content="width=, initial-scale=1.0">
+++    <title>Document</title>
+++</head>
+++<body>
+++    <p>
+++<ul>
+++    <li>pizza</li>
+++    <li>fries</li>
+++    <li>burger</li>
+++</ul>
+++<br>
+++<ol>
+++    <li>JavaScript</li>
+++    <li>Python</li>
+++    <li>Java</li>
+++    <li>PHP</li>
+++    <li>C#</li> 
+++</ol>
+++     <br>   
+++<ol>
+++<li>   computer Science
+++    
+++    <li>programming</li>
+++    <li>Java</li>
+++    <li>Python</li>
+++    <li>PHP</li>
+++
+++    <br>
+++    <br>
+++    Web Development
+++    <li>HTML</li>
+++    <li>CSS</li>
+++    <li>JavaScript</li>
+++
+++</li>
+++</ol>
+++    </p>
+++
+++
+++</body>
+++</html>
++\ No newline at end of file
++
++commit b5be91b759f5e8e1f8907a86272fad56018f3262
++Author: Lostark47 <lilransom47@gmail.com>
++Date:   Tue Sep 15 09:15:48 2026 +0800
++
++    Add files via upload
++
++diff --git a/about.html b/about.html
++new file mode 100644
++index 0000000..e69de29
++diff --git a/contact.html b/contact.html
++new file mode 100644
++index 0000000..e69de29
++diff --git a/index.html b/index.html
++new file mode 100644
++index 0000000..e69de29
++
++commit 05ebe7a18ffb23107e95b65ca471fde38352279d
++Author: Lostark47 <lilransom47@gmail.com>
++Date:   Tue Sep 15 09:10:08 2026 +0800
++
++    Create HTML - LAB
++
++diff --git a/HTML - LAB b/HTML - LAB
++new file mode 100644
++index 0000000..8b13789
++--- /dev/null
+++++ b/HTML - LAB	
++@@ -0,0 +1 @@
+++
++
++commit 3da9a384976aff6745d6fca6ec93073f3f104a31
++Author: Lostark47 <lilransom47@gmail.com>
++Date:   Sun Sep 6 14:38:08 2026 +0800
++
++    Create READ.md
++
++diff --git a/READ.md b/READ.md
++new file mode 100644
++index 0000000..8b13789
++--- /dev/null
+++++ b/READ.md
++@@ -0,0 +1 @@
+++
++
++commit e8697b7142c29863d79d110fe57d892c7037bb87
++Author: Lostark47 <lilransom47@gmail.com>
++Date:   Sat Sep 5 09:58:53 2026 +0800
++
++    Create jojo
++
++diff --git a/jojo b/jojo
++new file mode 100644
++index 0000000..8b13789
++--- /dev/null
+++++ b/jojo
++@@ -0,0 +1 @@
+++
++
++commit 61729378123545e7661f75d31465ce5cb29c5e7b
++Merge: 22c0fa8 c295238
++Author: M307 User <M307User@lab.uc-bcf.local>
++Date:   Sat Sep 5 09:49:06 2026 +0800
++
++    added new file
++
++commit 22c0fa803184f606faa6a41fb99f3753d05a3deb
++Author: M307 User <M307User@lab.uc-bcf.local>
++Date:   Sat Sep 5 09:46:22 2026 +0800
++
++    first commit
++
++diff --git a/README.md b/README.md
++new file mode 100644
++index 0000000..4496617
++Binary files /dev/null and b/README.md differ
++
++commit c295238ce922ccfd8646b8c473918ab311a08ce6
++Author: Lostark47 <lilransom47@gmail.com>
++Date:   Sat Sep 5 09:45:28 2026 +0800
++
++    Rename README.MD to README.md
++
++diff --git a/README.MD b/README.md
++similarity index 100%
++rename from README.MD
++rename to README.md
++
++commit 4e2d6d02f299b2d4a48ecd3112f89d215862f766
++Author: Lostark47 <lilransom47@gmail.com>
++Date:   Sat Sep 5 09:45:07 2026 +0800
++
++    Rename clone to README.MD
++
++diff --git a/clone b/README.MD
++similarity index 100%
++rename from clone
++rename to README.MD
++
++commit 7a78cb133dffa191bd4e2a80beecad9f8bf1c47f
++Author: Lostark47 <lilransom47@gmail.com>
++Date:   Sat Sep 5 09:30:13 2026 +0800
++
++    Update clone
++
++diff --git a/clone b/clone
++index 8b13789..1d6d704 100644
++--- a/clone
+++++ b/clone
++@@ -1 +1,7 @@
++-
+++echo "# WebTech" >> README.md
+++git init
+++git add README.md
+++git commit -m "first commit"
+++git branch -M main
+++git remote add origin https://github.com/Lostark47/WebTech.git
+++git push -u origin main
++
++commit d43b12ae47bfdaeca010ff46b8739d1ee842b933
++Author: Lostark47 <lilransom47@gmail.com>
++Date:   Sat Sep 5 09:26:49 2026 +0800
++
++    Create clone
++
++diff --git a/clone b/clone
++new file mode 100644
++index 0000000..8b13789
++--- /dev/null
+++++ b/clone
++@@ -0,0 +1 @@
+++
+
 commit ce17df3a73be29be3b0b3611bd82aa5287aa2938
-Author: Lostark47 <lilransom47@gmail.com>
-Date:   Tue Oct 13 01:32:20 2026 +0000
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-10-13 01:32:20 +0000
+Commit:     Lostark47 <lilransom47@gmail.com>
+CommitDate: 2026-10-13 01:32:20 +0000
 
     Completed Emmet Laboratory Activity
 
@@ -106,8 +1679,10 @@ index c9a723b..00410cc 100644
 \ No newline at end of file
 
 commit ffb42df8eca38cae6fed0202063ffc12fbb9123a
-Author: Lostark47 <lilransom47@gmail.com>
-Date:   Sat Oct 10 01:44:14 2026 +0000
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-10-10 01:44:14 +0000
+Commit:     Lostark47 <lilransom47@gmail.com>
+CommitDate: 2026-10-10 01:44:14 +0000
 
     Completed Emmet Laboratory Activity
 
@@ -150,8 +1725,10 @@ index 41a803f..83f5034 100644
 \ No newline at end of file
 
 commit 6e2c8375136cb77428a4987b0490dd4deecb2fb4
-Author: Lostark47 <lilransom47@gmail.com>
-Date:   Thu Oct 8 01:50:42 2026 +0000
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-10-08 01:50:42 +0000
+Commit:     Lostark47 <lilransom47@gmail.com>
+CommitDate: 2026-10-08 01:50:42 +0000
 
     initial commit
 
@@ -196,8 +1773,10 @@ index d01f779..c9a723b 100644
 \ No newline at end of file
 
 commit 8d98b1b944f0eb9ca97a1753129377ac7858f166
-Author: Lostark47 <lilransom47@gmail.com>
-Date:   Thu Oct 8 01:43:06 2026 +0000
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-10-08 01:43:06 +0000
+Commit:     Lostark47 <lilransom47@gmail.com>
+CommitDate: 2026-10-08 01:43:06 +0000
 
     initial commit
 
@@ -545,9 +2124,403 @@ index 0000000..d01f779
 +</html>
 \ No newline at end of file
 
+commit 9584b576dac8ba0501247e8963dd154e9d3580a3
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-10-06 09:52:37 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-10-06 09:52:37 +0800
+
+    Add files via upload
+
+diff --git a/04-form.html b/04-form.html
+new file mode 100644
+index 0000000..9e6c33a
+--- /dev/null
++++ b/04-form.html
+@@ -0,0 +1,27 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <form action="">
++        <input type="text" placeholder="25-6238-774" maxlength="11" required>
++        <input type="text" placeholder="full name" minlength="20" required>
++        <input type="email" placeholder="email" required>
++        <input type="password" placeholder="password" maxlength="30">
++        <input type="checkbox">
++        <select name="courses" id="">
++            <option value="">CITCS</option>
++            <option value="">CRIM</option>
++            <option value="">NURSING</option>
++        </select>
++        <input type="text">
++        <input type="radio">
++        <textarea name="comments" id=""></textarea>
++        <input type="submit">
++        <button>reset</button>
++    </form>
++</body>
++</html>
+\ No newline at end of file
+diff --git a/registration.html b/registration.html
+index 2334bef..2d3f62b 100644
+--- a/registration.html
++++ b/registration.html
+@@ -17,7 +17,8 @@
+ <input type="email" placeholder="awda@gmail.com" required >
+ 
+ <h3>Password</h3>
+-<input type="text" placeholder="Password" minlength="8" required>
++<input type="password" placeholder="Password" minlength="8" required>
++            
+ 
+ <h3>Birthday</h3>
+ 
+@@ -46,7 +47,7 @@
+ </select>
+ 
+ <p>Month</p>
+-<select name="month" id="">
++<select name="month">
+     <option value="">1</option>
+     <option value="">2</option>
+     <option value="">3</option>
+@@ -61,38 +62,7 @@
+     <option value="">12</option>
+ </select>
+ <p>day</p>
+-<select name="day" id="">
+-    <option value="">1</option>
+-    <option value="">2</option>
+-    <option value="">3</option>
+-    <option value="">4</option>
+-    <option value="">5</option>
+-    <option value="">6</option>
+-    <option value="">7</option>
+-    <option value="">8</option>
+-    <option value="">9</option>
+-    <option value="">10</option>
+-    <option value="">11</option>
+-    <option value="">12</option>
+-    <option value="">13</option>
+-    <option value="">14</option>
+-    <option value="">15</option>
+-    <option value="">16</option>
+-    <option value="">17</option>
+-    <option value="">18</option>
+-    <option value="">19</option>
+-    <option value="">20</option>
+-    <option value="">21</option>
+-    <option value="">22</option>
+-    <option value="">23</option>
+-    <option value="">24</option>
+-    <option value="">25</option>
+-    <option value="">26</option>
+-    <option value="">27</option>
+-    <option value="">28</option>
+-    <option value="">29</option>
+-    <option value="">30</option>
+-    <option value="">31</option>
++
+ 
+ </select>
+ 
+@@ -114,7 +84,7 @@
+ <h3>Address</h3>
+ <input type="text" placeholder="ex..#875 leana hill" required>
+ <h3>Comments</h3>
+-<input type="text" minlength="10">
++<textarea name="comments" id=""></textarea>
+ <br>
+ <br>
+ <button>Submit</button>
+diff --git a/skills.html b/skills.html
+index e69de29..d663c9d 100644
+--- a/skills.html
++++ b/skills.html
+@@ -0,0 +1,49 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <table border="1">
++        <tr>
++        <th>Skills</th>
++        <th>Level</th>
++        <th>Experience</th>
++        </tr>
++
++        <tr>
++            <td>Html</td>
++            <td>Beginner</td>
++            <td>5 months</td>
++        </tr>
++
++        <tr>
++            <td>CSS</td>
++            <td>Beginner</td>
++            <td>5 months</td>
++        </tr>
++
++        <tr>
++            <td>Java</td>
++            <td>Beginner</td>
++            <td>6 months</td>
++        </tr>
++
++        <tr>
++            <td>JavaScript</td>
++            <td>Beginner</td>
++            <td>2 months</td>
++        </tr>
++
++        <tr>
++            <td>C#</td>
++            <td>Beginner</td>
++            <td>4 months</td>
++        </tr>
++
++
++    </table>
++</body>
++</html>
+\ No newline at end of file
+
+commit 9086eaff0a89516aa91b9facae8bbc03fb6b2537
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-10-03 10:02:05 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-10-03 10:02:05 +0800
+
+    Add files via upload
+
+diff --git a/lists.html b/lists.html
+index 9226de9..8271eca 100644
+--- a/lists.html
++++ b/lists.html
+@@ -6,45 +6,39 @@
+     <title>Document</title>
+ </head>
+ <body>
+-    <p>
+-<ul>
+-    <li>pizza</li>
+-    <li>fries</li>
+-    <li>burger</li>
+-</ul>
+-<br>
+-<ol>
+-    <li>JavaScript</li>
++  <p>
++    <ul>
++        <li>pizza</li>
++        <li>burger </li>
++        <li>fries</li>
++    </ul>
++</p>
++
++
++
++ <ol>
++    <li>javascript</li>
+     <li>Python</li>
+-    <li>Java</li>
+-    <li>PHP</li>
+-    <li>C#</li> 
+-</ol>
+-     <br>   
+-<p>
++    <li>Java </li>
++    <li>PHP </li>
++    <li>C# </li>
++ </ol>
+ 
+-<li>   computer Science
+-<ol>programming</ol>
+-    <ol>
+-      <lo>  Java</lo>
+-      <br>
+-      <lo>  Python</lo>
+-      <br>
+-      <lo>  PHP</lo>
++ <ul>Computer science
++    <ol>programming
++        <li>java</li>
++        <li>Python</li>
++        <li>PHP</li>
+     </ol>
+-    <br>
+-    <br>
++ </ul>
+ 
+-    <li>Web Development</li>
++ <ul>
+     <ol>
+-      <lo>HTML</lo>
+-      <br>
+-      <lo>CSS</lo>
+-      <br>
+-      <lo>JavaScript</lo>
++        <li>Html</li>
++        <li>CSS</li>
++        <li>javascript</li>
+     </ol>
+-</li>
+-</p>
++ </ul>
+     </p>
+ 
+ 
+diff --git a/personalWEB.html b/personalWEB.html
+index 06d9913..181ac9c 100644
+--- a/personalWEB.html
++++ b/personalWEB.html
+@@ -6,15 +6,30 @@
+     <title>personal</title>
+ </head>
+ <body>
+-    <nav>
+-        <center>
+-        <a href="index.html">Home |</a>
+-        <a href="about.html">About |</a>
+-        <a href="education.html">Education |</a>
+-        <a href="lists.html">Skills |</a>
+-        <a href="contact.html">Contact</a>
+-        </center>
+-    </nav>
++   <nav>
++    <ul>
++        <li><a href="index.html">Home</a></li>
++        <li><a href="about.html">About</a></li>
++        <li><a href="education.html">Education</a></li>
++        <li><a href="skills.html">Skills</a></li>
++        <li><a href="contact.html">Contact</a></li>
++    </ul>
++   </nav>
++
++   <div class="container">
++    <header>
++        <h1>My portfolio</h1>
++        <p>Web developer</p>
++        <nav>
++            <ul>
++                <li><a href="">Menu 1</a></li>
++                <li><a href="">Menu 2</a></li>
++                <li><a href="">Menu 3</a></li>
++                <li><a href="">Menu 4</a></li>
++            </ul>
++        </nav>
++    </header>
++   </div>
+ 
+     
+ 
+diff --git a/registration.html b/registration.html
+index cf206a1..2334bef 100644
+--- a/registration.html
++++ b/registration.html
+@@ -14,7 +14,7 @@
+ <h3>Student ID</h3>
+ <input type="text" placeholder="62-3541-361" maxlength="11" minlength="11" required>
+ <h3>Email</h3>
+-<input type="text" placeholder="uwju@gmail.com"   required>
++<input type="email" placeholder="awda@gmail.com" required >
+ 
+ <h3>Password</h3>
+ <input type="text" placeholder="Password" minlength="8" required>
+@@ -23,7 +23,6 @@
+ 
+ <p>Year</p>
+ <select name="year" id="">
+-    <option value="">2000</option>
+     <option value="">2001</option>
+     <option value="">2002</option>
+     <option value="">2003</option>
+@@ -34,7 +33,18 @@
+     <option value="">2008</option>
+     <option value="">2009</option>
+     <option value="">2010</option>
++    <option value="">2011</option>
++    <option value="">2012</option>
++    <option value="">2013</option>
++    <option value="">2014</option>
++    <option value="">2015</option>
++    <option value="">2016</option>
++    <option value="">2017</option>
++    <option value="">2018</option>
++    <option value="">2019</option>
++    <option value="">2020</option>
+ </select>
++
+ <p>Month</p>
+ <select name="month" id="">
+     <option value="">1</option>
+diff --git a/semantic.html b/semantic.html
+index c5c0c26..17054b9 100644
+--- a/semantic.html
++++ b/semantic.html
+@@ -6,28 +6,27 @@
+     <title>Document</title>
+ </head>
+ <body>
+-    <header><h1>The importance of web Development skills</h1></header>
+-    <nav><p>
+-        
+-        <a href="index.html"> Home </a>
+-         |
+-        <a href="about.html"> About </a>
+-         |
+-        <a href="contact.html"> Contact </a>
+-        
+-    </p></nav>
+-    <main>
+-        <h2>skill u need to learn</h2>
+-        <p>master javascript,java,python,C++</p>
+-        <section> <article>
+-            Web developer
+-        </article></section>
+-        <aside>awdawdaw</aside>
+-        <p>llllll</p>
++    <header>
++        <h1>The importance of Coding</h1>
++    </header>
++
++    <nav>
++        <ul>
++            <li><a href="index.html">Home</a></li>
++            <li><a href="about.html">About</a></li>
++            <li><a href="skills.html">Skills</a></li>
++            <li><a href="contact.html">Contact</a></li>
++        </ul>
++    </nav>
+ 
++    <main>
++        <section>
++            <article></article>
++        </section>
+     </main>
++
+     <footer>
+-        the end
++        <p></p>
+     </footer>
+ </body>
+ </html>
+\ No newline at end of file
+
 commit 80c5d95751203d036cb183bf1e549a83b1fa5e3e
-Author: Lostark47 <lilransom47@gmail.com>
-Date:   Sat Oct 3 01:45:59 2026 +0000
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-10-03 01:45:59 +0000
+Commit:     Lostark47 <lilransom47@gmail.com>
+CommitDate: 2026-10-03 01:45:59 +0000
 
     update
 
@@ -787,9 +2760,223 @@ index c5c0c26..9da1e61 100644
  </html>
 \ No newline at end of file
 
+commit 795432d76034496d8e97a7e35591b0be90d7ca9a
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-10-01 09:18:16 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-10-01 09:18:16 +0800
+
+    Add files via upload
+
+diff --git a/education.html b/education.html
+new file mode 100644
+index 0000000..59d753d
+--- /dev/null
++++ b/education.html
+@@ -0,0 +1,11 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    
++</body>
++</html>
+\ No newline at end of file
+diff --git a/personalWEB.html b/personalWEB.html
+index a7aef5f..06d9913 100644
+--- a/personalWEB.html
++++ b/personalWEB.html
+@@ -10,11 +10,14 @@
+         <center>
+         <a href="index.html">Home |</a>
+         <a href="about.html">About |</a>
++        <a href="education.html">Education |</a>
+         <a href="lists.html">Skills |</a>
+         <a href="contact.html">Contact</a>
+         </center>
+     </nav>
+ 
++    
++
+ 
+ </body>
+ </html>
+\ No newline at end of file
+
+commit f02f7998055f471dec3a6251ce682909c3afe6bf
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-09-26 10:06:42 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-26 10:06:42 +0800
+
+    Add files via upload
+
+diff --git a/personalWEB.html b/personalWEB.html
+new file mode 100644
+index 0000000..a7aef5f
+--- /dev/null
++++ b/personalWEB.html
+@@ -0,0 +1,20 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>personal</title>
++</head>
++<body>
++    <nav>
++        <center>
++        <a href="index.html">Home |</a>
++        <a href="about.html">About |</a>
++        <a href="lists.html">Skills |</a>
++        <a href="contact.html">Contact</a>
++        </center>
++    </nav>
++
++
++</body>
++</html>
+\ No newline at end of file
+diff --git a/registration.html b/registration.html
+index ecda3fe..cf206a1 100644
+--- a/registration.html
++++ b/registration.html
+@@ -12,7 +12,7 @@
+ <h3>Name</h3>
+         <input type="text"  placeholder="name" maxlength="30" required>
+ <h3>Student ID</h3>
+-<input type="text" placeholder="62-3541-361" maxlength="11" required>
++<input type="text" placeholder="62-3541-361" maxlength="11" minlength="11" required>
+ <h3>Email</h3>
+ <input type="text" placeholder="uwju@gmail.com"   required>
+ 
+@@ -88,11 +88,13 @@
+ 
+ <h3>Gender</h3>
+ <select name="gender" id="" required>
++    <option value="">...</option>
+     <option value="">male</option>
+     <option value="">female</option>
+ </select>
+ <h3>Program</h3>
+ <select name="courses" id="" required>
++    <option value="">...</option>
+     <option value="">CITCS</option>
+     <option value="">CRIM</option>
+     <option value="">Accountancy</option>
+diff --git a/skills.html b/skills.html
+new file mode 100644
+index 0000000..e69de29
+
+commit b8fdff6e4d1232cb4d0b39b439c8075221e502f8
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-09-24 09:51:32 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-24 09:51:32 +0800
+
+    Add files via upload
+
+diff --git a/lists.html b/lists.html
+index 7bfdb6d..9226de9 100644
+--- a/lists.html
++++ b/lists.html
+@@ -21,25 +21,30 @@
+     <li>C#</li> 
+ </ol>
+      <br>   
++<p>
+ 
+ <li>   computer Science
+-    
+-    <li>programming</li>
+-    <lo>
+-    <li>Java</li>
+-    <li>Python</li>
+-    <li>PHP</li>
+-    </lo>
++<ol>programming</ol>
++    <ol>
++      <lo>  Java</lo>
++      <br>
++      <lo>  Python</lo>
++      <br>
++      <lo>  PHP</lo>
++    </ol>
+     <br>
+     <br>
++
+     <li>Web Development</li>
+-    <lo>
+-    <li>HTML</li>
+-    <li>CSS</li>
+-    <li>JavaScript</li>
+-</lo>
++    <ol>
++      <lo>HTML</lo>
++      <br>
++      <lo>CSS</lo>
++      <br>
++      <lo>JavaScript</lo>
++    </ol>
+ </li>
+-
++</p>
+     </p>
+ 
+ 
+diff --git a/registration.html b/registration.html
+index f6b0d10..ecda3fe 100644
+--- a/registration.html
++++ b/registration.html
+@@ -7,17 +7,18 @@
+ </head>
+ <body>
+     <form action="">
++        <center>
+ <h1>Registration form</h1>
+ <h3>Name</h3>
+         <input type="text"  placeholder="name" maxlength="30" required>
+ <h3>Student ID</h3>
+-<input type="text" placeholder="62-3541-361" required>
++<input type="text" placeholder="62-3541-361" maxlength="11" required>
+ <h3>Email</h3>
+ <input type="text" placeholder="uwju@gmail.com"   required>
+-<center>
++
+ <h3>Password</h3>
+ <input type="text" placeholder="Password" minlength="8" required>
+-</center>
++
+ <h3>Birthday</h3>
+ 
+ <p>Year</p>
+@@ -102,11 +103,12 @@
+ <input type="text" placeholder="ex..#875 leana hill" required>
+ <h3>Comments</h3>
+ <input type="text" minlength="10">
+-
++<br>
++<br>
+ <button>Submit</button>
+ <button>reset</button>
+ 
+-
++</center>
+     </form>
+ </body>
+ </html>
+\ No newline at end of file
+
 commit c88506169e5d6c9114b611e5905e94ac937037c8
-Author: Lostark47 <lilransom47@gmail.com>
-Date:   Sat Sep 19 09:59:30 2026 +0800
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-09-19 09:59:30 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-19 09:59:30 +0800
 
     Add files via upload
 
@@ -930,8 +3117,10 @@ index a03254d..c5c0c26 100644
      <footer>
 
 commit 2dd47730151bbb11ef04013d226a15336efb60b1
-Author: Lostark47 <lilransom47@gmail.com>
-Date:   Sat Sep 19 09:39:05 2026 +0800
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-09-19 09:39:05 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-19 09:39:05 +0800
 
     Add files via upload
 
@@ -1008,8 +3197,10 @@ index 0000000..a03254d
 \ No newline at end of file
 
 commit 7489e4416fe89a0c697291f52863b488e8e71bda
-Author: Lostark47 <lilransom47@gmail.com>
-Date:   Thu Sep 17 09:59:23 2026 +0800
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-09-17 09:59:23 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-17 09:59:23 +0800
 
     Add files via upload
 
@@ -1027,8 +3218,10 @@ index e1c6ac3..e05f71d 100644
  <h3>Comments</h3>
 
 commit 174bf517b1ef8716b2e8ff4d4c3f108468d2f071
-Author: Lostark47 <lilransom47@gmail.com>
-Date:   Thu Sep 17 09:56:30 2026 +0800
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-09-17 09:56:30 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-17 09:56:30 +0800
 
     Add files via upload
 
@@ -1256,8 +3449,10 @@ index 0000000..a98de33
 \ No newline at end of file
 
 commit 38e31259c40c57baef21c0c0e19b05ae0431a092
-Author: Lostark47 <lilransom47@gmail.com>
-Date:   Tue Sep 15 10:00:27 2026 +0800
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-09-15 10:00:27 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-15 10:00:27 +0800
 
     Add files via upload
 
@@ -1282,8 +3477,10 @@ index e69de29..f71f025 100644
 \ No newline at end of file
 
 commit 043bc8843e9c2bbfe6ba6020492375845ff7952d
-Author: Lostark47 <lilransom47@gmail.com>
-Date:   Tue Sep 15 09:57:45 2026 +0800
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-09-15 09:57:45 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-15 09:57:45 +0800
 
     Add files via upload
 
@@ -1424,8 +3621,10 @@ index 0000000..855a8e9
 \ No newline at end of file
 
 commit b5be91b759f5e8e1f8907a86272fad56018f3262
-Author: Lostark47 <lilransom47@gmail.com>
-Date:   Tue Sep 15 09:15:48 2026 +0800
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-09-15 09:15:48 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-15 09:15:48 +0800
 
     Add files via upload
 
@@ -1440,8 +3639,10 @@ new file mode 100644
 index 0000000..e69de29
 
 commit 05ebe7a18ffb23107e95b65ca471fde38352279d
-Author: Lostark47 <lilransom47@gmail.com>
-Date:   Tue Sep 15 09:10:08 2026 +0800
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-09-15 09:10:08 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-15 09:10:08 +0800
 
     Create HTML - LAB
 
@@ -1454,8 +3655,10 @@ index 0000000..8b13789
 +
 
 commit 3da9a384976aff6745d6fca6ec93073f3f104a31
-Author: Lostark47 <lilransom47@gmail.com>
-Date:   Sun Sep 6 14:38:08 2026 +0800
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-09-06 14:38:08 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-06 14:38:08 +0800
 
     Create READ.md
 
@@ -1468,8 +3671,10 @@ index 0000000..8b13789
 +
 
 commit e8697b7142c29863d79d110fe57d892c7037bb87
-Author: Lostark47 <lilransom47@gmail.com>
-Date:   Sat Sep 5 09:58:53 2026 +0800
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-09-05 09:58:53 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-05 09:58:53 +0800
 
     Create jojo
 
@@ -1483,14 +3688,18 @@ index 0000000..8b13789
 
 commit 61729378123545e7661f75d31465ce5cb29c5e7b
 Merge: 22c0fa8 c295238
-Author: M307 User <M307User@lab.uc-bcf.local>
-Date:   Sat Sep 5 09:49:06 2026 +0800
+Author:     M307 User <M307User@lab.uc-bcf.local>
+AuthorDate: 2026-09-05 09:49:06 +0800
+Commit:     M307 User <M307User@lab.uc-bcf.local>
+CommitDate: 2026-09-05 09:49:06 +0800
 
     added new file
 
 commit 22c0fa803184f606faa6a41fb99f3753d05a3deb
-Author: M307 User <M307User@lab.uc-bcf.local>
-Date:   Sat Sep 5 09:46:22 2026 +0800
+Author:     M307 User <M307User@lab.uc-bcf.local>
+AuthorDate: 2026-09-05 09:46:22 +0800
+Commit:     M307 User <M307User@lab.uc-bcf.local>
+CommitDate: 2026-09-05 09:46:22 +0800
 
     first commit
 
@@ -1500,8 +3709,10 @@ index 0000000..4496617
 Binary files /dev/null and b/README.md differ
 
 commit c295238ce922ccfd8646b8c473918ab311a08ce6
-Author: Lostark47 <lilransom47@gmail.com>
-Date:   Sat Sep 5 09:45:28 2026 +0800
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-09-05 09:45:28 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-05 09:45:28 +0800
 
     Rename README.MD to README.md
 
@@ -1511,8 +3722,10 @@ rename from README.MD
 rename to README.md
 
 commit 4e2d6d02f299b2d4a48ecd3112f89d215862f766
-Author: Lostark47 <lilransom47@gmail.com>
-Date:   Sat Sep 5 09:45:07 2026 +0800
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-09-05 09:45:07 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-05 09:45:07 +0800
 
     Rename clone to README.MD
 
@@ -1522,8 +3735,10 @@ rename from clone
 rename to README.MD
 
 commit 7a78cb133dffa191bd4e2a80beecad9f8bf1c47f
-Author: Lostark47 <lilransom47@gmail.com>
-Date:   Sat Sep 5 09:30:13 2026 +0800
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-09-05 09:30:13 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-05 09:30:13 +0800
 
     Update clone
 
@@ -1542,8 +3757,10 @@ index 8b13789..1d6d704 100644
 +git push -u origin main
 
 commit d43b12ae47bfdaeca010ff46b8739d1ee842b933
-Author: Lostark47 <lilransom47@gmail.com>
-Date:   Sat Sep 5 09:26:49 2026 +0800
+Author:     Lostark47 <lilransom47@gmail.com>
+AuthorDate: 2026-09-05 09:26:49 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-05 09:26:49 +0800
 
     Create clone
 
