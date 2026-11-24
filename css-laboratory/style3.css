@@ -1,0 +1,33 @@
+body{
+    background-color: lightblue;
+    font-family:sans-serif;
+}
+
+head{
+    font-size:32px;
+    color:darkblue;
+    text-align: center;
+}
+
+.section{
+    font-size:22px;
+    color:darkgreen;
+}
+
+p{
+    font-size:16px;
+    height:1.6;
+}
+
+ul{
+    padding-left: 1.5rem;
+}
+
+a{
+    color: #145da0;
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+}
